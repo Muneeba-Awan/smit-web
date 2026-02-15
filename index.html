@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Campus Portal - Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-waves"></div>
+    <div class="custom-shape"></div>
+
+    <div class="container">
+        <div class="login-wrapper">
+            <div class="row w-100 align-items-center">
+                
+                <div class="col-lg-6 content-side">
+                    <img src="logo.png" alt="Saylani Logo" class="logo-img">
+                    <h1 class="main-title">Campus Portal</h1>
+                    <p class="sub-text">Manage reports, complaints & events in one place.</p>
+                </div>
+
+                <div class="col-lg-6 d-flex justify-content-center">
+                    <div class="login-card">
+                        <h2 class="login-header text-center">Login</h2>
+                        
+                        <form action="#">
+                            <div class="mb-1">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control-custom w-100" placeholder="Enter your email">
+                            </div>
+
+                            <div class="mb-1">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control-custom w-100" placeholder="Enter your password">
+                            </div>
+
+                            <div class="role-selector">
+                                <button type="button" class="role-btn active">Student</button>
+                                <button type="button" class="role-btn">Admin</button>
+                            </div>
+<br>
+                            <button type="submit" class="btn-login">Log In</button><br>
+                            <br>
+                            <button type="button" class="btn-google">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" class="google-icon" alt="Google">
+                                Sign in with Google
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+<div class="container py-4">
+
+    <!-- Header -->
+    <div class="d-flex align-items-center mb-3">
+        <div class="bg-success text-white p-2 rounded me-2">
+            👜
+        </div>
+        <h5 class="mb-0">Submit Complaint</h5>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero-section mb-4 card-custom">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="fw-bold">Community Cleanup</h2>
+            <p class="mb-3">Saturday, 22th June</p>
+            <button class="btn btn-light btn-custom">City Park</button>
+        </div>
+    </div>
+
+    <!-- Events Row -->
+    <div class="row g-4">
+
+        <!-- Tech Workshop -->
+        <div class="col-md-6">
+            <div class="card card-custom">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top event-img">
+                <div class="card-body">
+                    <h5 class="card-title">Tech Workshop</h5>
+                    <p class="text-muted">June 5</p>
+                    <button class="btn btn-success btn-sm btn-custom float-end">Register</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Health Camp -->
+        <div class="col-md-6">
+            <div class="card card-custom">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef" class="card-img-top event-img">
+                <div class="card-body">
+                    <h5 class="card-title">Health Camp</h5>
+                    <p class="text-muted">July 5</p>
+                    <button class="btn btn-success btn-sm btn-custom float-end">Register</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<div class="container">
+<div class="row">
+
+    <!-- Sidebar -->
+    <div class="col-md-2 sidebar">
+        <h5 class="mb-4">Dashboard</h5>
+
+        <a href="#" class="active"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a>
+        <a href="#"><i class="bi bi-box me-2"></i>Lost & Found</a>
+        <a href="#"><i class="bi bi-exclamation-circle me-2"></i>Complaints</a>
+        <a href="#"><i class="bi bi-people me-2"></i>Volunteers</a>
+        <a href="#"><i class="bi bi-bell me-2"></i>Notifications</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="col-md-10 p-4">
+
+        <h4 class="mb-4">Lost & Found Report</h4>
+
+        <!-- Stats Row -->
+        <div class="row g-4 mb-4">
+
+            <div class="col-md-3">
+                <div class="card card-custom p-3">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-primary text-white stat-icon me-3">
+                            <i class="bi bi-clipboard-data"></i>
+                        </div>
+                        <div>
+                            <small>Total Reports</small>
+                            <h4>128</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card card-custom p-3">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-danger text-white stat-icon me-3">
+                            <i class="bi bi-exclamation-triangle"></i>
+                        </div>
+                        <div>
+                            <small>Active Complaints</small>
+                            <h4>5</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card card-custom p-3">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-success text-white stat-icon me-3">
+                            <i class="bi bi-check-circle"></i>
+                        </div>
+                        <div>
+                            <small>Items Matched</small>
+                            <h4>12</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card card-custom p-3">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-warning text-white stat-icon me-3">
+                            <i class="bi bi-calendar-event"></i>
+                        </div>
+                        <div>
+                            <small>Events Registered</small>
+                            <h4>8</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="card card-custom p-3 mb-4">
+            <h5 class="mb-3">Recent Activity</h5>
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div><i class="bi bi-phone me-2"></i>Phone</div>
+                <span class="badge bg-warning badge-custom">Pending</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div><i class="bi bi-backpack me-2"></i>Backpack</div>
+                <span class="badge bg-success badge-custom">Resolved</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center">
+                <div><i class="bi bi-wallet2 me-2"></i>Wallet</div>
+                <span class="badge bg-info badge-custom">Matching</span>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="d-flex gap-3 flex-wrap">
+            <button class="btn btn-success action-btn">
+                <i class="bi bi-plus-circle me-2"></i>Report Lost Item
+            </button>
+
+            <button class="btn btn-outline-success action-btn">
+                <i class="bi bi-file-earmark-text me-2"></i>Submit Complaint
+            </button>
+
+            <button class="btn btn-outline-warning action-btn">
+                <i class="bi bi-calendar-plus me-2"></i>Register For Event
+            </button>
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container py-5">
+
+    <!-- Submit Complaint Card -->
+    <div class="card card-custom p-4 mb-5">
+        <h4 class="mb-4">
+            <i class="bi bi-journal-text text-success me-2"></i>
+            Submit Complaint
+        </h4>
+
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Complaint Title</label>
+                <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Category</label>
+                <select class="form-select">
+                    <option>Backpacks</option>
+                    <option>Electronics</option>
+                    <option>Wallet</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Description</label>
+                <textarea class="form-control" rows="4"></textarea>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Location</label>
+                <select class="form-select">
+                    <option>City Park</option>
+                    <option>Main Campus</option>
+                    <option>Office Block</option>
+                </select>
+            </div>
+
+            <!-- Urgency -->
+            <div class="urgency-box mb-4 d-flex align-items-center gap-4 flex-wrap">
+                <strong class="me-3">
+                    <i class="bi bi-flag text-success me-2"></i>
+                    Urgency
+                </strong>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="urgency">
+                    <label class="form-check-label text-success">Low</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="urgency">
+                    <label class="form-check-label text-warning">Medium</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="urgency">
+                    <label class="form-check-label text-danger">High</label>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn btn-submit">
+                    Submit Complaint
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- My Complaints Section -->
+    <div class="card card-custom p-4">
+        <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap">
+            <h5 class="mb-2">My Complaints</h5>
+            <small>Status: All | Category: All</small>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>ID</th>
+                        <th>Complaint</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>503</td>
+                        <td>Wi-Fi Not Working</td>
+                        <td><i class="bi bi-geo-alt me-1"></i>Dr Nest</td>
+                        <td>
+                            <span class="badge bg-warning status-badge">
+                                Pending
+                            </span>
+                        </td>
+                        <td><i class="bi bi-three-dots"></i></td>
+                    </tr>
+
+                    <tr>
+                        <td>504</td>
+                        <td>Leaky Pipe</td>
+                        <td><i class="bi bi-geo-alt me-1"></i>City Park</td>
+                        <td>
+                            <span class="badge bg-success status-badge">
+                                Resolved
+                            </span>
+                        </td>
+                        <td><i class="bi bi-three-dots"></i></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
